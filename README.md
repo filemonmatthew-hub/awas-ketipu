@@ -8,7 +8,7 @@ A scam-spotting game: protect Grandma's phone by checking each chat against her 
 
 - 12 days, 4 bosses, daily challenge and endless mode
 - 200 written chats plus generated look-alikes
-- Online leaderboard for the endless mode (Supabase); the rest of the game works offline
+- Online leaderboard for the endless mode: optional Google login, one locked nickname per account (Supabase). Everything else works offline
 - One HTML file, works offline
 
 Open `index.html` to play.
